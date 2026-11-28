@@ -25,6 +25,11 @@ updates:
           - '@sveltejs/*'
           - 'svelte-*'
           - 'vite'
+      # GraphQL Code Generator zusammen: cli und client-preset hängen voneinander ab,
+      # ein Major nur eines der beiden bricht `pnpm codegen` (#85/#86).
+      graphql-codegen:
+        patterns:
+          - '@graphql-codegen/*'
       # Build-/Test-Toolchain zusammen
       tooling:
         patterns:
