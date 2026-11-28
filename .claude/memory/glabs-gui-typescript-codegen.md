@@ -19,6 +19,6 @@ How it works now (for any future GUI GraphQL work):
 - Deps added: @graphql-codegen/cli, @graphql-codegen/client-preset, @graphql-typed-document-node/core, svelte2tsx. The last two were needed explicitly (typed-document-node import + plucking gql from .svelte files) under pnpm's strict layout.
 - The dynamic schema-driven assignment form legitimately uses `Record<string, any>` for form/row values (bind:value/bind:checked over arbitrary keys); everything else is strictly typed.
 
-**TypeScript stays on 5.x**: TS 7 (Go-based tsc) crashes the current svelte-check — this is why dependabot #8 was closed. Bump to TS 7 only once svelte-check supports it. See [[glabs-gui-ci-dependabot]].
+**TypeScript stays below 7** (currently 6.x): TS 7 (Go-based tsc) crashes the current svelte-check — this is why dependabot #8 was closed. Bump to TS 7 only once svelte-check supports it. See [[glabs-gui-ci-dependabot]].
 
 Related: [[glabs-gui-repo]], [[glabs-gui-env-check-gotcha]].
